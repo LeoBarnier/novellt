@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVELLT — Independent Clothing</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f8f6;color:#171717;font-family:Arial,sans-serif}
+header{height:75px;padding:0 6%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ddd}
+.logo{font-size:27px;font-weight:900;letter-spacing:-2px}
+nav{display:flex;gap:25px;font-size:11px;text-transform:uppercase;letter-spacing:1px}
+a{color:inherit;text-decoration:none}
+.hero{min-height:75vh;padding:9% 7%;display:flex;flex-direction:column;justify-content:space-between;background:#efefec}
+.label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#777}
+h1{font-size:clamp(65px,15vw,170px);letter-spacing:-.1em;line-height:.8;margin:90px 0;font-weight:900}
+.hero p{font-size:15px;line-height:1.6;max-width:330px}
+section{padding:75px 7%}
+h2{font-size:clamp(35px,6vw,65px);letter-spacing:-.07em;margin:12px 0 35px}
+.intro{font-size:clamp(20px,3vw,30px);line-height:1.3;max-width:700px}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:#ddd;border:1px solid #ddd}
+.categories a{background:#f8f8f6;padding:30px 20px;font-size:22px}
+.categories a:hover{background:#e8e8e5}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.product-image{height:300px;background:#e8e8e5;display:flex;align-items:center;justify-content:center;font-size:12px;letter-spacing:3px}
+.product:nth-child(2) .product-image{background:#dedbd5}
+.product:nth-child(3) .product-image{background:#d8d8d5}
+.product p{font-size:13px}
+.product small{color:#777}
+.about{background:#eaeae6}
+.about p{max-width:500px;line-height:1.7;font-size:16px}
+footer{padding:30px 7%;border-top:1px solid #ddd;display:flex;justify-content:space-between;font-size:10px;letter-spacing:1px}
+@media(max-width:600px){
+nav{gap:12px;font-size:9px}
+header{height:65px}
+.categories{grid-template-columns:repeat(2,1fr)}
+.categories a{font-size:19px;padding:23px 15px}
+.products{grid-template-columns:1fr 1fr}
+.product:last-child{display:none}
+.product-image{height:210px}
+section{padding:55px 6%}
+.hero{min-height:70vh;padding:10% 6%}
+}
+</style>
+</head>
+<body>
+<header>
+<a class="logo" href="#">NOVELLT®</a>
+<nav>
+<a href="#shop">Shop</a>
+<a href="#about">About</a>
+</nav>
+</header>
+
+<main>
+<div class="hero">
+<div class="label">Independent clothing project · 2026</div>
+<h1>NOVELLT<br>STUDIO.</h1>
+<p>Une vision indépendante du vêtement. Des idées, des formes et une identité en construction.</p>
+<div class="label">Discover the project ↓</div>
+</div>
+
+<section>
+<div class="label">01 / Direction</div>
+<h2>Beyond the ordinary.</h2>
+<p class="intro">NOVELLT explore une approche libre et créative du vêtement. Chaque création participe à construire un univers visuel unique.</p>
+</section>
+
+<section id="shop">
+<div class="label">02 / Collections</div>
+<h2>Explore.</h2>
+<div class="categories">
+<a href="#pieces">Hauts ↗</a>
+<a href="#pieces">Pantalons ↗</a>
+<a href="#pieces">Pulls ↗</a>
+<a href="#pieces">Vestes ↗</a>
+<a href="#pieces">Shorts ↗</a>
+<a href="#pieces">Accessoires ↗</a>
+</div>
+</section>
+
+<section id="pieces">
+<div class="label">03 / First studies</div>
+<h2>Coming soon.</h2>
+<div class="products">
+<div class="product">
+<div class="product-image">N / 001</div>
+<p>Study 001<br><small>Hoodie concept · À venir</small></p>
+</div>
+<div class="product">
+<div class="product-image">N / 002</div>
+<p>Study 002<br><small>Essential piece · À venir</small></p>
+</div>
+<div class="product">
+<div class="product-image">N / 003</div>
+<p>Study 003<br><small>Outerwear · À venir</small></p>
+</div>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="label">04 / About NOVELLT</div>
+<h2>Clothing as<br>a language.</h2>
+<p>NOVELLT est un projet créatif indépendant en construction. Notre objectif : développer un univers à travers le vêtement, le graphisme et les idées.</p>
+</section>
+</main>
+
+<footer>
+<span>© NOVELLT 2026</span>
+<span>INDEPENDENT PROJECT</span>
+</footer>
+</body>
+</html>
